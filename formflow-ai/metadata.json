@@ -1,0 +1,6 @@
+{
+  "name": "FormFlow AI",
+  "description": "Voice-first AI form assistant for scanning physical paper forms, tapping fields for spoken guidance in Hindi, Marathi, Tamil, and Simple English, and live voice help outside the app.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
